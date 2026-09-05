@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Codex Session Backup: an independent personal utility for preserving local conversation history in the owner's Google Drive.">
+  <title>Codex Session Backup</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header><a class="brand" href="./">Codex Session Backup</a><nav aria-label="Main"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav></header>
+  <main>
+    <p class="eyebrow">Personal backup utility</p>
+    <h1>Your conversation history,<br>saved for later.</h1>
+    <p class="lead">Codex Session Backup is an independently maintained, locally run tool that copies archived conversation files to the owner's private Google Drive.</p>
+    <section>
+      <h2>What it does</h2>
+      <p>The utility preserves original, uncompressed JSONL transcripts, creates readable text companions, and records integrity manifests. Files are grouped by year and installation. Changed conversations receive new backup revisions.</p>
+      <p>Uploads are read back and checked. File recovery downloads saved copies and checks their integrity before placing them in a separate local directory. Compatibility with future conversation software is not guaranteed.</p>
+    </section>
+    <section>
+      <h2>Why Google authorization is requested</h2>
+      <p>The tool uses the Google Drive API to locate its designated backup folder, upload and verify files, and download them for recovery. It checks account identity, folder ownership, and sharing metadata for safety checks.</p>
+      <p>The current OAuth configuration requests the broad Google Drive permission, not access limited by Google to one folder. The tool is configured to operate on its designated backup area; that configuration is not a restriction on what the OAuth permission itself allows.</p>
+    </section>
+    <section>
+      <h2>Runs on the owner's computer</h2>
+      <p>This website is informational only. It has no sign-in form, does not run the backup service, and does not receive transcripts or Google credentials. Google authorization is performed separately by the local utility.</p>
+      <p>Optional scheduled backups run locally. A separately gated retention feature is designed to retain the latest 500 archived root conversations and protect active or incomplete conversation trees. It is not enabled merely by authorizing Google access.</p>
+    </section>
+    <section>
+      <h2>Privacy and support</h2>
+      <p>Backups are readable files, without application-level encryption. Keep the destination private and review transcript contents for sensitive information before backing them up. See the <a href="privacy.html">privacy policy</a> and <a href="terms.html">terms of use</a>.</p>
+      <p>Maintainer: Paolo Lobitana. Contact: <a href="mailto:paolo.lobitana@gmail.com">paolo.lobitana@gmail.com</a>.</p>
+    </section>
+  </main>
+  <footer>Independent personal project. Not an official product of, or endorsed by, OpenAI or Google.</footer>
+</body>
+</html>
