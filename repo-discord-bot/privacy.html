@@ -27,6 +27,10 @@
       <h2>What the bots store and share</h2>
       <p>When someone submits a video to create a GIF, the rendering worker processes the video in temporary storage on AWS. Previews and saved GIFs are uploaded to Google Drive. The shared catalog stores each saved GIF’s Drive file ID, title, category, description, usage notes and source attribution. The Drive files stay private. When someone previews or replays a GIF, the bot sends a copy to Discord. The Discord message controls who can see that copy.</p>
 
+      <h2>Visual descriptions for search</h2>
+      <p>When visual search is enabled, the bots sample frames from the final GIF and send them to OpenAI to describe its visible action and readable text. This takes place after saving and can also apply to GIFs already in the shared catalog. A member can separately request suggestions while editing a draft. The OpenAI request uses the API’s storage setting turned off.</p>
+      <p>The catalog keeps the search description separately from the title, tags and notes that members enter. Both bots can use it to find a GIF by description. The description is omitted from the card. Removing the catalog entry also removes its search description from active use. The underlying Drive file stays private; replay sends a copy to Discord.</p>
+
       <h2>Access, retention and removal</h2>
       <p>The bots use Google Drive data to save, file and retrieve catalog GIFs. The bots use and transfer this data in accordance with the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including its Limited Use requirements. Saved GIFs and catalog entries are kept until removed. You can discard a preview from its creation card or contact the operator to request removal of a catalog entry or a posted copy. The Google Drive account owner can remove Drive files directly and revoke the connection in their <a href="https://myaccount.google.com/connections">Google Account connections</a>.</p>
 
